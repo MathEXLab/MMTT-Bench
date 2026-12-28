@@ -1,3 +1,10 @@
+<a href="https://www.mathexlab.com/software/#mmtt-bench">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo.svg" alt="MMTT-Bench, a MathEXLab package" height="72">
+  </picture>
+</a>
+
 # MMTT-Bench: Multiodal Text Time Series Benchmark
 
 This repository is the official implementation of [When Does Text Inform? Benchmarking Information-Theoretic Metrics for Multimodal Time-Series Forecasting](https://arxiv.org/abs/2609.11282).
