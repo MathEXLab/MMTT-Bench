@@ -11,6 +11,8 @@
 
 *A synthetic benchmark that measures how much information text annotations carry about the future of a time series, and whether forecasting models use it.*
 
+---
+
 This repository is the official implementation of [When Does Text Inform? Benchmarking Information-Theoretic Metrics for Multimodal Time-Series Forecasting](https://arxiv.org/abs/2609.11282).
 
 A synthetic benchmark for measuring whether natural language annotations carry information about future time series values, and whether regression models can exploit that information. The benchmark combines controlled signal generation with ground-truth annotation categories to give reproducible measurements via information theory and supervised regression.
