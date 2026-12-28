@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-# MMTT-Bench: Multiodal Text Time Series Benchmark
+# MMTT-Bench: Multimodal Text Time Series Benchmark
 
 This repository is the official implementation of [When Does Text Inform? Benchmarking Information-Theoretic Metrics for Multimodal Time-Series Forecasting](https://arxiv.org/abs/2609.11282).
 
