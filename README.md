@@ -6,6 +6,10 @@
 </a>
 
 # MMTT-Bench: Multimodal Text Time Series Benchmark
+[![Paper](https://img.shields.io/badge/paper-arXiv%202609.11282-blue)](https://arxiv.org/abs/2609.11282)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/MathEXLab/MMTT-Bench/blob/main/LICENSE)
+
+*A synthetic benchmark that measures how much information text annotations carry about the future of a time series, and whether forecasting models use it.*
 
 This repository is the official implementation of [When Does Text Inform? Benchmarking Information-Theoretic Metrics for Multimodal Time-Series Forecasting](https://arxiv.org/abs/2609.11282).
 
